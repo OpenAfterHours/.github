@@ -15,6 +15,7 @@
   | [`watchfire`](https://github.com/OpenAfterHours/watchfire) | Static analysis for UK financial regulatory citations in Python code. |
   | [`mooring`](https://github.com/OpenAfterHours/mooring) | Mooring is a single-file app (mooring.pyz / mooring.exe) that lets a team of data analysts pull, edit, and push marimo notebooks stored in a shared GitHub repo — without git installed on their machines. |
   | [`hailer`](https://github.com/OpenAfterHours/hailer) | Hailer is a cli tool that allows analysts to quickly analyse their data and contain the python code within a container so that the agent can only interact with what you want it to. |
+  | [`abeam`](https://github.com/OpenAfterHOurs/abeam) | Abeam is a cli tool that allows users to use Claude/Copilot/Code/Hailer and have easy access to tools to see what the agent is doing (file viewer/git/note space/multi agent viewer/shell) in the same cli view| 
 
   ## Why we are building these tools?
 
