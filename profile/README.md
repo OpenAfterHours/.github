@@ -1,30 +1,30 @@
 # The OpenAfterHours.club
 
-  > Open-source tooling for the regulatory work that protects the public but
-  > rarely makes the slide deck — written by engineers, for engineers, in the
+  > Open-source tooling for the analysts, engineers and anyone working with data - especially those working within the regulatory space. This is the work that
+  > rarely makes the slide deck but makes a difference — written by engineers, for EVERYONE, in the
   > small hours.
 
   **Landing page** → [openafterhours.club](https://openafterhours.github.io)
 
-  ## What we have shiped
+  ## What we have shipped
 
   | Repo | What it does |
   | --- | --- |
   | [`rwa_calculator`](https://github.com/OpenAfterHours/rwa_calculator) | UK Credit Risk & Counterparty Credit Risk RWA engine for CRR (Basel 3.0) and Basel 3.1 (PRA PS1/26). Standardised, F-IRB, A-IRB, Slotting. Polars all the way down. |
   | [`moonlit`](https://github.com/OpenAfterHours/moonlit) | Bundle a uv-managed project — or a whole uv workspace — into a single self-contained zipapp per PEP 441. No installer, no host venv, just one `.pyz`. |
   | [`watchfire`](https://github.com/OpenAfterHours/watchfire) | Static analysis for UK financial regulatory citations in Python code. |
-  | [`curfew`](https://github.com/OpenAfterHours/curfew) | curfew is a local-first Python dependency & module-boundary checker. |
   | [`mooring`](https://github.com/OpenAfterHours/mooring) | Mooring is a single-file app (mooring.pyz / mooring.exe) that lets a team of data analysts pull, edit, and push marimo notebooks stored in a shared GitHub repo — without git installed on their machines. |
+  | [`hailer`](https://github.com/OpenAfterHours/hailer) | Hailer is a cli tool that allows analysts to quickly analyse their data and contain the python code within a container so that the agent can only interact with what you want it to. |
 
   ## Why we are building these tools?
 
-  Regulation protects the public and it shouldn't cost the bank millions to comply.
+  The back office protects the public - especially the regulatory work - but it shouldn't cost the bank millions to comply.
 
-  - **Open source by default.** Capital-adequacy code shouldn't be a black box.
+  - We are **Open source by default.** Capital-adequacy code shouldn't be a black box.
     Every formula in the open, every assumption auditable, every result
-    reproducible from the same lockfile.
+    reproducible from the same `.lock` file.
   - **Lowest possible overhead.** Compliance work doesn't generate revenue —
-    every hour spent on it is a tax on the bank and it's cusomers. Polars and uv keep that tax
+    every hour spent on it is a tax on the bank and it's consumers. Polars and uv keep that tax
     small. Millions of exposures in seconds, not hours.
   - **Built after hours.** Maintained by engineers in the spare hours
     that don't belong to a quarterly cycle — which is, it turns out, exactly
@@ -32,10 +32,10 @@
 
   ## Stack
 
-  Python · Polars · uv · marimo · Apache 2.0
+  Python · Rust · Polars · DuckDB ·uv · marimo
 
   ## Get involved
 
-  Issues, discussions, and PRs welcome on any repo. If you've shipped this
+  Issues and discussions welcome on any repo. If you've shipped this
   kind of code in a bank and want a place to do the open-source version,
   this is it.
