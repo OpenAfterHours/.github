@@ -6,11 +6,13 @@
 
   **Landing page** → [openafterhours.club](https://openafterhours.github.io)
 
-  ## What we have shipped
+  ## Projects
 
-  | Repo | What it does |
+  | Project | What it does |
   | --- | --- |
   | [`rwa_calculator`](https://github.com/OpenAfterHours/rwa_calculator) | UK Credit Risk & Counterparty Credit Risk RWA engine for CRR (Basel 3.0) and Basel 3.1 (PRA PS1/26). Standardised, F-IRB, A-IRB, Slotting. Polars all the way down. |
+  | [RWA Filer](https://openafterhours.github.io/rwa_calculator/rwa-filer/) · [PyPI](https://pypi.org/project/rwa-filer/) | Validate UK regulatory returns against published Bank of England rules and build XBRL filing packages. A standalone package in the RWA Calculator repository. |
+  | [`bothybook`](https://github.com/OpenAfterHours/bothybook) | Give AI agents shared team memory in a synced folder. Save and find handovers, decisions and guidance, with citations back to the source files. |
   | [`moonlit`](https://github.com/OpenAfterHours/moonlit) | Bundle a uv-managed project — or a whole uv workspace — into a single self-contained zipapp per PEP 441. No installer, no host venv, just one `.pyz`. |
   | [`watchfire`](https://github.com/OpenAfterHours/watchfire) | Static analysis for UK financial regulatory citations in Python code. |
   | [`mooring`](https://github.com/OpenAfterHours/mooring) | Mooring is a single-file app (mooring.pyz / mooring.exe) that lets a team of data analysts pull, edit, and push marimo notebooks stored in a shared GitHub repo — without git installed on their machines. |
